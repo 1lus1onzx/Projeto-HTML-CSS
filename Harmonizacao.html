@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Harmonização - Canastrao</title>
+    <base target="_blank">
+    <link rel="stylesheet" type="text/css" href="CanastraoCSS.css">
+    <link href='https://fonts.googleapis.com/css?family=Karla|Stoke' rel='stylesheet'>
+</head>
+<body>
+<header>
+    <img class="imgLogo" src="Imagens/CanastraoLogoTopo.png" alt="Logo Topo">
+    <address class="ender">
+        Av. Gorgonzola, 235<br>
+        Tel: (21) 91235-1235<br>
+        <a href="mailto:contato@canastrao.com.br">contato@canastrao.com.br</a>
+    </address>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="CanastraoQueijos.html">Apresentação</a></li>
+        <li><a href="Queijos.html">Queijos</a></li>
+        <li><a href="Harmonizacao.html">Harmonização</a></li>
+        <li><a href="Pedidos.html">Pedidos</a></li>
+    </ul>
+</nav>
+
+<section>
+    <div class="harmonizacao">
+        <h1>Harmonização de Queijos e Vinhos</h1>
+        <h2>Queijos Nacionais:</h2>
+        <ul>
+            <li><a href="#" onclick="abrirModal(event, 'modalCanastra')">Canastra</a></li>
+            <li><a href="#" onclick="abrirModal(event, 'modalMinas')">Minas</a></li>
+        </ul>
+        <h2>Queijos Internacionais:</h2>
+        <ul>
+            <li><a href="#" onclick="abrirModal(event, 'modalGorgonzola')">Gorgonzola</a></li>
+        </ul>
+    </div>
+
+    <!-- Modal Canastra -->
+    <div id="modalCanastra" class="modal">
+        <div class="modal-content janQueijos">
+            <h2>Canastra</h2>
+            <img src="Imagens/QueijoCanastra.jpg" alt="Queijo Canastra">
+            <p class="janDesc">Harmoniza perfeitamente com tintos de corpo médio e taninos macios.</p>
+            <button onclick="fecharModal('modalCanastra')">Fechar</button>
+        </div>
+    </div>
+
+    <!-- Modal Minas -->
+    <div id="modalMinas" class="modal">
+        <div class="modal-content janQueijos">
+            <h2>Minas</h2>
+            <img src="Imagens/QueijoMinas.jpg" alt="Queijo Minas">
+            <p class="janDesc">Quando combinado com goiabada ou mel, espumantes ou brancos de acidez branda.</p>
+            <button onclick="fecharModal('modalMinas')">Fechar</button>
+        </div>
+    </div>
+
+    <!-- Modal Gorgonzola -->
+    <div id="modalGorgonzola" class="modal">
+        <div class="modal-content janQueijos">
+            <h2>Gorgonzola</h2>
+            <img src="Imagens/QueijoGorgonzola.jpg" alt="Queijo Gorgonzola">
+            <p class="janDesc">Harmoniza com vinhos intensamente aromáticos e com tendência adocicada, como os do Porto, os Madeira ou Moscatéis.</p>
+            <button onclick="fecharModal('modalGorgonzola')">Fechar</button>
+        </div>
+    </div>
+</section>
+
+<script>
+    function abrirModal(event, id) {
+        event.preventDefault(); // Impede que o link abra uma nova página
+        document.getElementById(id).style.display = 'block';
+    }
+
+    function fecharModal(id) {
+        document.getElementById(id).style.display = 'none';
+    }
+</script>
+</body>
+</html>

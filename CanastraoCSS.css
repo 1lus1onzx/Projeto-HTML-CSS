@@ -1,0 +1,280 @@
+/*
+* Estilo Seções
+*/
+header {
+    display: block;
+    margin-bottom: 1px;
+}
+nav {
+    display: block;
+    width: 20%;
+    float: left;
+}
+section {
+    display: block;
+    width: 70%;
+    float: right;
+}
+/*
+* Estilo Geral
+*/
+body {
+    color: #3366BB;
+    font-size: 20px;
+    background-color: #EEDDAA;
+    font-family: "karla", "verdana", "ubuntu";
+}
+a:link, a:visited {
+    text-decoration: none;
+}
+a:link { color: #2255AA; }
+a:visited { color: #2255CC; }
+ol, ul { line-height: 200%; }
+
+/*
+* Estilo Nav
+*/
+nav ul {
+    color: #332277;
+    margin-top: 40px;
+    line-height: 230%;
+    list-style-type: square;
+}
+/*
+* Estilo Header
+*/
+.ender {
+    float: right;
+    text-align: right;
+    font-size: 14px;
+    line-height: 140%;
+    font-family: "stoke", "Lucida Bright", "liberation";
+}
+img.imgLogo {
+    padding-bottom: 15px;
+    border-bottom: 3px solid #3366BB;
+    margin-bottom: 6px;
+}
+.address-menu {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    text-align: right;
+}
+/***************************************
+* Estilo Seção Apresentação
+*/
+div.apres {
+    text-align: center;
+    font-size: 16px;
+}
+
+/* Estilo Seção Harmonização */
+div.harmonizacao {
+    text-align: left;
+    font-size: 18px;
+    margin: 20px;
+    background-color: #FFFFBB;
+    padding: 15px;
+    border: 2px solid #3366BB;
+    color: #3366BB;
+}
+
+div.harmonizacao h1 {
+    font-family: 'Stoke', serif;
+    color: #3366BB;
+    text-align: center;
+}
+
+div.harmonizacao h2 {
+    font-family: 'Karla', sans-serif;
+    color: #2255AA;
+    margin-top: 20px;
+}
+
+div.harmonizacao ul {
+    list-style-type: disc;
+    margin-left: 20px;
+}
+
+div.harmonizacao li {
+    margin-bottom: 10px;
+}
+
+/* Estilo listaQueijo */
+.listaQueijo {
+    width: 440px;
+    color: #3366BB;
+    background-color: #FFFFBB;
+    padding: 10px;
+    border: 2px solid #3366BB;
+    margin: 0 auto 10px auto;
+}
+
+.tabQueijo {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #FFFFBB;
+    font-family: 'Karla', sans-serif;
+}
+
+.tabQueijo th, .tabQueijo td {
+    border: 1px solid #3366BB;
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.tabQueijo .colTH {
+    background-color: #3366BB;
+    color: white;
+    font-weight: bold;
+}
+
+.tabQueijo .linTH {
+    font-size: 18px;
+    background-color: #D9CBA3;
+    color: #3366BB;
+    font-weight: bold;
+}
+
+.menuTab {
+    background-color: #D9CBA3;
+    font-weight: bold;
+    color: #3366BB;
+}
+
+.descricao {
+    border: none;
+    background-color: #FFFFBB;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.descricao img, .descricaoQueijo img {
+    width: 150px;
+    height: auto;
+    margin: 10px 0;
+    display: block;
+}
+
+.descricaoQueijo {
+    text-align: center;
+}
+
+.descricaoQueijo p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/* Estilo Formulários */
+form {
+    background-color: #FFFFCC;
+    border: 1px solid #000;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%;
+}
+
+fieldset {
+    border: 1px solid #000;
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+legend {
+    font-weight: bold;
+    color: #333;
+}
+
+label {
+    display: inline-block;
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+input[type="text"], input[type="email"], input[type="tel"], input[type="date"], textarea, select {
+    width: calc(100% - 120px);
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+textarea {
+    height: 50px;
+}
+
+input[type="radio"] {
+    margin-right: 5px;
+}
+
+button {
+    margin-top: 10px;
+    padding: 5px 10px;
+    background-color: #FFCC66;
+    border: 1px solid #000;
+    cursor: pointer;
+}
+
+button[type="reset"] {
+    margin-left: 10px;
+}
+
+/* Estilo Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.4);
+}
+
+.modal-content {
+    background-color: #FEFEFE;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 50%;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+}
+
+modal-content img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.modal-content button {
+    background-color: #F44336;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.modal-content button:hover {
+    background-color: #D32F2F;
+}
+
+/* Estilo Janela Queijos */
+.janQueijos {
+    text-align: center;
+    font-size: 14px;
+    color: #3366BB;
+    background-color: #FFFFBB;
+    padding: 10px;
+    border: 2px solid #3366BB;
+    margin: 0 auto 10px auto;
+}
+
+.janDesc {
+    text-align: left;
+    margin: 10px 0;
+}
